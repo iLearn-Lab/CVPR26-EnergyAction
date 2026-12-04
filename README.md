@@ -213,7 +213,7 @@ bash scripts/rlbench/eval_ebm_bimanual_composer.sh /path/to/checkpoint.pth
 nohup bash scripts/rlbench/eval_ebm_bimanual_composer.sh my_experiment > eval_my_experiment.log 2>&1 &
 ```
 
-<details>
+<!-- <details> -->
 <summary><b>Evaluated Bimanual Tasks (13 tasks)</b></summary>
 
 | Task | Task |
@@ -228,7 +228,7 @@ nohup bash scripts/rlbench/eval_ebm_bimanual_composer.sh my_experiment > eval_my
 
 **Note.** Due to a bug in RLBench2, some tasks may return no result during multi-task evaluation. Rerunning the affected tasks can resolve this issue. Some tasks may therefore have been evaluated more than once. We report the mean and standard deviation of the resulting success rates. For the journal version, we reevaluated the checkpoint used in the conference paper over multiple runs, using more random seeds than in the original evaluation.
 
-</details>
+<!-- </details> -->
 
 ## Project Structure
 
