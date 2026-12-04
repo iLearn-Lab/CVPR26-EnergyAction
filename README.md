@@ -228,6 +228,8 @@ nohup bash scripts/rlbench/eval_ebm_bimanual_composer.sh my_experiment > eval_my
 
 </details>
 
+**Note.** Due to a bug in RLBench2, some tasks may return no result during multi-task evaluation. Rerunning the affected tasks can resolve this issue. Some tasks may therefore have been evaluated more than once. We report the mean and standard deviation of the resulting success rates. For the journal version, we reevaluated the checkpoint used in the conference paper over multiple runs, using more random seeds than in the original evaluation.
+
 ## Project Structure
 
 ```
